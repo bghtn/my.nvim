@@ -19,7 +19,7 @@ vim.o.updatetime = 50
 vim.o.timeoutlen = 300
 
 vim.o.scrolloff = 10
-vim.o.signcolumn = "yes"
+vim.o.signcolumn = 'yes'
 
 vim.o.termguicolors = true
-
+vim.o.mouse = ''

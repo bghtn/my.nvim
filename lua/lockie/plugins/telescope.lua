@@ -22,6 +22,9 @@ return {
         { '<leader>fb', '<cmd>Telescope buffers<cr>',    desc = 'Buffers' },
         { '<leader>fr', '<cmd>Telescope oldfiles<cr>',   desc = 'Recent files' },
         { '<leader>fh', '<cmd>Telescope help_tags<cr>',  desc = 'Help tags' },
-        { '<leader>fp', '<cmd>Telescope git_files<cr>',  desc = 'Project files' },
+        { '<leader>fp', '<cmd>Telescope git_files<cr>',    desc = 'Project files' },
+        { '<leader>gb', '<cmd>Telescope git_branches<cr>', desc = 'Branches' },
+        { '<leader>gc', '<cmd>Telescope git_commits<cr>',  desc = 'Commits' },
+        { '<leader>gs', '<cmd>Telescope git_status<cr>',   desc = 'Status' },
     },
 }
