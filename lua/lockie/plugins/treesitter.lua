@@ -34,7 +34,9 @@ return {
         end,
     },
     {
+        -- Pins the current function/class/block header at the top of the screen
+        -- as you scroll down through it
         'nvim-treesitter/nvim-treesitter-context',
-        opts = { enable = true },
+        opts = { enable = false },
     },
 }

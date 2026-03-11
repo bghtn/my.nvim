@@ -22,4 +22,5 @@ vim.o.scrolloff = 10
 vim.o.signcolumn = 'yes'
 
 vim.o.termguicolors = true
+vim.o.cursorline = true
 vim.o.mouse = ''

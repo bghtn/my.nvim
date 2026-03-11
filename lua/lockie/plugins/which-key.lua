@@ -3,7 +3,7 @@ return {
   event = 'VeryLazy',
   opts = {
     preset = 'helix',
-    delay = 300,
+    delay = 100,
     icons = {
       mappings = vim.g.have_nerd_font,
     },
@@ -18,6 +18,7 @@ return {
       { '<leader>b', group = 'buffer' },
       { '<leader>w', group = 'window' },
       { '<leader>x', group = 'diagnostics' },
+      { '<leader>v', group = 'venv' },
     },
   },
 }

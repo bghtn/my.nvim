@@ -1,5 +1,6 @@
 return {
   'mfussenegger/nvim-lint',
+  enabled = false,
   event = { 'BufWritePost', 'BufReadPost' },
   config = function()
     local lint = require('lint')
