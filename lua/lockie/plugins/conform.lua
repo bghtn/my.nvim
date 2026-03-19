@@ -1,15 +1,24 @@
 return {
   'stevearc/conform.nvim',
   event = 'BufWritePre',
-  opts = {
-    format_on_save = {
-      timeout_ms = 5000,
-      lsp_format = 'fallback',
-    },
-    formatters_by_ft = {
-      python = { 'ruff_format' },
-      go = { 'gofmt' },
-      lua = { 'stylua' },
-    },
-  },
+  keys = { { '<leader>lo', desc = 'Toggle format on save' } },
+  config = function()
+    vim.g.format_on_save_enabled = true
+    require('conform').setup {
+      format_on_save = function()
+        if not vim.g.format_on_save_enabled then return nil end
+        return { timeout_ms = 5000, lsp_format = 'fallback' }
+      end,
+      formatters_by_ft = {
+        python = { 'ruff_format' },
+        go = { 'gofmt' },
+        lua = { 'stylua' },
+      },
+    }
+
+    vim.keymap.set('n', '<leader>lo', function()
+      vim.g.format_on_save_enabled = not vim.g.format_on_save_enabled
+      vim.notify('format on save: ' .. (vim.g.format_on_save_enabled and 'on' or 'off'), vim.log.levels.INFO)
+    end, { desc = 'Toggle format on save' })
+  end,
 }

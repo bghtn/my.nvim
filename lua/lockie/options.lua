@@ -24,3 +24,19 @@ vim.o.signcolumn = 'yes'
 vim.o.termguicolors = true
 vim.o.cursorline = true
 vim.o.mouse = ''
+
+-- Auto set terminal title to "file - project - Neovim" (project only if in a git repo)
+vim.o.title = true
+vim.api.nvim_create_autocmd({ 'BufEnter', 'BufFilePost' }, {
+  callback = function()
+    local file = vim.fn.expand('%:t')
+    if file == '' then file = '[No Name]' end
+    local git_dir = vim.fn.finddir('.git', vim.fn.expand('%:p:h') .. ';')
+    if git_dir ~= '' then
+      local project = vim.fn.fnamemodify(git_dir .. '/..', ':p:h:t')
+      vim.o.titlestring = file .. ' - ' .. project .. ' - Neovim'
+    else
+      vim.o.titlestring = file .. ' - Neovim'
+    end
+  end,
+})
