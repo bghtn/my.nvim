@@ -10,7 +10,7 @@ return {
         return { timeout_ms = 5000, lsp_format = 'fallback' }
       end,
       formatters_by_ft = {
-        python = { 'ruff_format' },
+        python = { 'black' },
         go = { 'gofmt' },
         lua = { 'stylua' },
       },

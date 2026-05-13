@@ -2,14 +2,18 @@ return {
   {
     'neovim/nvim-lspconfig',
     dependencies = {
-      'williamboman/mason.nvim',
-      'williamboman/mason-lspconfig.nvim',
+      'mason-org/mason.nvim',
+      'mason-org/mason-lspconfig.nvim',
       'WhoIsSethDaniel/mason-tool-installer.nvim',
       'j-hui/fidget.nvim',
       { 'folke/lazydev.nvim', ft = 'lua', opts = {} },
     },
     config = function()
-      require('fidget').setup({})
+      require('fidget').setup({
+        progress = {
+          ignore = { 'basedpyright' },
+        },
+      })
       require('mason').setup()
       require('mason-tool-installer').setup {
         ensure_installed = {
@@ -54,7 +58,6 @@ return {
 
       vim.keymap.set('n', 'gd', vim.lsp.buf.definition, { desc = 'Go to definition', silent = true })
       vim.keymap.set('n', 'gD', vim.lsp.buf.declaration, { desc = 'Go to declaration', silent = true })
-      vim.keymap.set('n', 'gr', vim.lsp.buf.references, { desc = 'References', silent = true })
       vim.keymap.set('n', 'K', vim.lsp.buf.hover, { desc = 'Hover docs' })
       vim.keymap.set('n', '<leader>lr', vim.lsp.buf.rename, { desc = 'Rename' })
       vim.keymap.set('n', '<leader>la', vim.lsp.buf.code_action, { desc = 'Code action' })

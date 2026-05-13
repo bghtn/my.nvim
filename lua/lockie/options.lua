@@ -23,7 +23,7 @@ vim.o.signcolumn = 'yes'
 
 vim.o.termguicolors = true
 vim.o.cursorline = true
-vim.o.mouse = ''
+vim.o.mouse = 'a'
 
 -- Auto set terminal title to "file - project - Neovim" (project only if in a git repo)
 vim.o.title = true

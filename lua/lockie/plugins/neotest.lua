@@ -13,7 +13,7 @@ return {
         adapters = {
           require 'neotest-python' {
             runner = 'pytest',
-            python = function() return vim.fn.trim(vim.fn.system 'poetry run which python') end,
+            python = function() return require('venv-selector').python() end,
           },
         },
       }

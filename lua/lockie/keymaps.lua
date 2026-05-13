@@ -18,11 +18,6 @@ vim.keymap.set('n', '<Down>', '<Nop>')
 vim.keymap.set('n', '<Left>', '<Nop>')
 vim.keymap.set('n', '<Right>', '<Nop>')
 
--- Disable the mouse
-vim.keymap.set('n', '<LeftMouse>', '<Nop>')
-vim.keymap.set('n', '<RightMouse>', '<Nop>')
-vim.keymap.set('v', '<LeftMouse>', '<Nop>')
-vim.keymap.set('v', '<RightMouse>', '<Nop>')
 
 -- Disable the scroll wheel
 vim.keymap.set('n', '<ScrollWheelUp>', '<Nop>')
