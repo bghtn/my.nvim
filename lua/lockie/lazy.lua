@@ -14,4 +14,5 @@ vim.opt.rtp:prepend(lazypath)
 require('lazy').setup {
   spec = 'lockie.plugins',
   change_detection = { notify = false },
+  rocks = { enabled = false },
 }

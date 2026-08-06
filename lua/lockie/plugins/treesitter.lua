@@ -24,6 +24,7 @@ local ensure_installed = {
     'gitignore',
     'regex',
     'comment',
+    'sql',
 }
 
 return {
@@ -58,9 +59,5 @@ return {
                 end,
             })
         end,
-    },
-    {
-        'nvim-treesitter/nvim-treesitter-context',
-        opts = { enable = false },
     },
 }

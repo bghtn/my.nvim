@@ -12,5 +12,10 @@ return {
     completion = {
       documentation = { auto_show = true },
     },
+    cmdline = {
+      completion = {
+        list = { selection = { preselect = false, auto_insert = false } },
+      },
+    },
   },
 }

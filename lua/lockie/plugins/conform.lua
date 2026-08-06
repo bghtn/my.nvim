@@ -13,6 +13,13 @@ return {
         python = { 'black' },
         go = { 'gofmt' },
         lua = { 'stylua' },
+        sql = { 'sqlfluff' },
+        mysql = { 'sqlfluff' },
+      },
+      formatters = {
+        sqlfluff = {
+          args = { 'format', '--dialect=ansi', '--disable-progress-bar', '-' },
+        },
       },
     }
 

@@ -4,6 +4,7 @@ return {
     opts = {
          options = {
             theme = 'poimandres',
+            -- theme = 'catppuccin-nvim', -- restore alongside the catppuccin spec in plugins/colorscheme.lua
             globalstatus = true,
         },
         sections = {
@@ -18,8 +19,14 @@ return {
                 },
                 'filetype',
             },
-            lualine_y = { 'progress', 'location' },
-            lualine_z = { function() return os.date '%H:%M' end },
+            lualine_y = { 'location' },
+            lualine_z = {
+                function()
+                    local git_dir = vim.fn.finddir('.git', vim.fn.expand('%:p:h') .. ';')
+                    if git_dir == '' then return '' end
+                    return vim.fn.fnamemodify(git_dir .. '/..', ':p:h:t')
+                end,
+            },
         },
     },
 }

@@ -91,6 +91,7 @@ return {
       vim.keymap.set('n', '<leader>dq', function() dap.terminate() end, { desc = 'Terminate session', unpack(opts) })
       vim.keymap.set('n', '<leader>du', function() dapui.toggle() end, { desc = 'Toggle UI', unpack(opts) })
       vim.keymap.set('n', '<leader>dl', function() dapui.toggle { layout = 2 } end, { desc = 'Toggle full layout', unpack(opts) })
+      vim.keymap.set('n', '<leader>td', function() dap_python.test_method() end, { desc = 'Debug nearest test', unpack(opts) })
     end,
   },
 }

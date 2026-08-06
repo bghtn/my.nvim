@@ -20,6 +20,7 @@ return {
           'ruff',
           'stylua',
           'debugpy',
+          'sqlfluff',
         },
       }
       require('mason-lspconfig').setup {
@@ -27,6 +28,7 @@ return {
           'lua_ls',
           'basedpyright',
           'gopls',
+          'sqls',
         },
       }
 
@@ -54,7 +56,7 @@ return {
         },
       })
 
-      vim.lsp.enable { 'lua_ls', 'basedpyright', 'gopls' }
+      vim.lsp.enable { 'lua_ls', 'basedpyright', 'gopls', 'sqls' }
 
       vim.keymap.set('n', 'gd', vim.lsp.buf.definition, { desc = 'Go to definition', silent = true })
       vim.keymap.set('n', 'gD', vim.lsp.buf.declaration, { desc = 'Go to declaration', silent = true })

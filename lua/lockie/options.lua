@@ -15,8 +15,11 @@ vim.o.wrap = false
 
 vim.o.showmode = false
 
-vim.o.updatetime = 50
+vim.o.updatetime = 250
 vim.o.timeoutlen = 300
+
+-- Needed so auto-session restores filetype/highlighting correctly
+vim.o.sessionoptions = 'blank,buffers,curdir,folds,help,tabpages,winsize,winpos,terminal,localoptions'
 
 vim.o.scrolloff = 10
 vim.o.signcolumn = 'yes'
