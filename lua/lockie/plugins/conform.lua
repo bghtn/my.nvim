@@ -15,6 +15,12 @@ return {
         lua = { 'stylua' },
         sql = { 'sqlfluff' },
         mysql = { 'sqlfluff' },
+        javascript = { 'prettier' },
+        javascriptreact = { 'prettier' },
+        typescript = { 'prettier' },
+        typescriptreact = { 'prettier' },
+        json = { 'prettier' },
+        jsonc = { 'prettier' },
       },
       formatters = {
         sqlfluff = {

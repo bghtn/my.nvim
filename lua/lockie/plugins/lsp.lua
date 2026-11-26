@@ -21,6 +21,7 @@ return {
           'stylua',
           'debugpy',
           'sqlfluff',
+          'prettier',
         },
       }
       require('mason-lspconfig').setup {
@@ -29,6 +30,8 @@ return {
           'basedpyright',
           'gopls',
           'sqls',
+          'vtsls',
+          'eslint',
         },
       }
 
@@ -56,7 +59,18 @@ return {
         },
       })
 
-      vim.lsp.enable { 'lua_ls', 'basedpyright', 'gopls', 'sqls' }
+      vim.lsp.config('vtsls', {
+        settings = {
+          typescript = {
+            inlayHints = {
+              parameterNames = { enabled = 'literals' },
+              variableTypes = { enabled = true },
+            },
+          },
+        },
+      })
+
+      vim.lsp.enable { 'lua_ls', 'basedpyright', 'gopls', 'sqls', 'vtsls', 'eslint' }
 
       vim.keymap.set('n', 'gd', vim.lsp.buf.definition, { desc = 'Go to definition', silent = true })
       vim.keymap.set('n', 'gD', vim.lsp.buf.declaration, { desc = 'Go to declaration', silent = true })
