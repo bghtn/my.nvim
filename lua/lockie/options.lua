@@ -24,7 +24,9 @@ vim.o.sessionoptions = 'blank,buffers,curdir,folds,help,tabpages,winsize,winpos,
 vim.o.scrolloff = 10
 vim.o.signcolumn = 'yes'
 
-vim.o.termguicolors = true
+-- Off so colours come from the terminal's palette (Rex theme) rather than
+-- hardcoded hex values.
+vim.o.termguicolors = false
 vim.o.cursorline = true
 vim.o.mouse = 'a'
 

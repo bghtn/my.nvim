@@ -3,8 +3,7 @@ return {
     dependencies = { 'echasnovski/mini.icons' },
     opts = {
          options = {
-            theme = 'poimandres',
-            -- theme = 'catppuccin-nvim', -- restore alongside the catppuccin spec in plugins/colorscheme.lua
+            theme = '16color', -- built-in theme using the terminal's ANSI palette
             globalstatus = true,
         },
         sections = {
