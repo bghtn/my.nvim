@@ -28,8 +28,6 @@ return {
         ensure_installed = {
           'lua_ls',
           'basedpyright',
-          'gopls',
-          'sqls',
           'vtsls',
           'eslint',
         },
@@ -70,7 +68,7 @@ return {
         },
       })
 
-      vim.lsp.enable { 'lua_ls', 'basedpyright', 'gopls', 'sqls', 'vtsls', 'eslint' }
+      vim.lsp.enable { 'lua_ls', 'basedpyright', 'vtsls', 'eslint' }
 
       vim.keymap.set('n', 'gd', vim.lsp.buf.definition, { desc = 'Go to definition', silent = true })
       vim.keymap.set('n', 'gD', vim.lsp.buf.declaration, { desc = 'Go to declaration', silent = true })
